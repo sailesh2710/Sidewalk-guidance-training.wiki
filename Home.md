@@ -6,7 +6,10 @@
 
 ## Section 1 - Goal statement
 Visually impaired individuals often encounter significant challenges in navigating unmarked walkways and identifying potential hazards. We propose a computer vision solution designed to assist them in safely traversing walkways. This system will not only guide users along optimal paths but also detect and alert them to walkway imperfections, such as cracks or uneven surfaces, thereby enhancing their mobility and reducing the risk of injury.
-![image](https://github.com/user-attachments/assets/d342374e-9125-4170-b760-95401c83a18c)
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/d342374e-9125-4170-b760-95401c83a18c" alt="Image" width="800" />
+</div>
+
 
 ## Section 2 - Development Platform and Target AVD and Device for testing
 The project will target Android API Level 34 (Android 14), which was released in October 2023. We will be using Android Studio version 2024.1.1 (Koala) and OpenCV version 4.10.0 for development. Testing will be conducted on a Google Pixel 6 device.
@@ -27,7 +30,9 @@ We employ a technique that combines Deep Convolutional Neural Networks (CNNs) wi
 ## Section 4 – GUI
 The GUI consists of a simple camera preview that gives bounding boxes on imperfections and best path in case of unmarked walkway. It gives users alerts whenever there is something hazardous ahead of them.
 
-![image](https://github.com/user-attachments/assets/64c7f878-21aa-41f4-adf0-ca173db82321)
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/64c7f878-21aa-41f4-adf0-ca173db82321" alt="Image" width="250" />
+</div>
 
 ## References
 [[1] C. Y. Koh, M. Ali and A. Hendawi, "CrackLens: Automated Sidewalk Crack Detection and Segmentation," in IEEE Transactions on Artificial Intelligence, doi: 10.1109/TAI.2024.3435608](https://ieeexplore.ieee.org/document/10618902)
