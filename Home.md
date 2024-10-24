@@ -27,7 +27,40 @@ We propose a combination of YOLOv3 Mini, known for its speed and high accuracy i
 ### 3.3 Navigation in Unmarked Streets
 We employ a technique that combines Deep Convolutional Neural Networks (CNNs) with a color line model-based prior within a Conditional Random Field (CRF) framework. This approach aims to improve the accuracy of detecting and navigating through unmarked street environments.
 
-## Section 4 – GUI
+## Section 4 - Pipleline
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/7b042e17-bbf8-4b07-877c-43138dff1fc1" alt="Image" width="1050" />
+</div>
+
+The image shows a pipeline that uses a combination of object detection, regression, and large language models (LLMs) to process and interpret sidewalk damage.
+
+1.	Detection (YOLO v3/v5):
+	•	The first stage involves detecting a crack or damage on a sidewalk using a YOLO (You Only Look Once) object detection model (versions v3 or v5). In the image, YOLO detects and highlights the crack with a green bounding box.
+2.	Regression (Vision Transformer - ViT):
+	•	The second stage applies a Vision Transformer (ViT) model to the detected region. ViT performs regression, assessing the severity of the crack or damage. In the example, the crack is labeled with a severity score (0.9), indicating a significant level of damage.
+3.	LLM (Large Language Model):
+	•	The third stage involves feeding the subimages (ordered by severity) into a large language model. The LLM interprets the results and provides a human-readable suggestion or instruction. In this case, it generates a message like:
+	•	“Major crack ahead in the middle, please walk along the left of the sidewalk.”
+
+This pipeline could be used in real-time applications to identify and assess hazards (e.g., damaged sidewalks) and guide pedestrians or other agents with actionable advice.
+
+## Section 5 - Architecture
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/864298d6-b411-47e7-b17d-62bc3adc4e81" alt="Image" width="550" />
+</div>
+This architecture showcases a Vision Transformer (ViT) for classifying sidewalk damage severity:
+
+1.	Input Image: The image is split into small patches.
+2.	Patch + Position Embedding: Each patch is flattened and embedded with positional information, including a learnable class token.
+3.	Linear Projection: Patches are projected into a vector space.
+4.	Transformer Encoder: Processes the patches using self-attention to capture global relationships.
+5.	MLP Head: Outputs the severity level (low, medium, high) from the class token.
+6.	LLM: The severity level is passed to an LLM to generate actionable feedback (e.g., walking advice).
+
+In essence, the ViT classifies the severity of detected damage, which is then interpreted by the LLM to produce user guidance.
+
+
+## Section 6 – GUI
 The GUI consists of a simple camera preview that gives bounding boxes on imperfections and best path in case of unmarked walkway. It gives users alerts whenever there is something hazardous ahead of them.
 
 <div align="center">
