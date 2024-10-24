@@ -29,7 +29,7 @@ We employ a technique that combines Deep Convolutional Neural Networks (CNNs) wi
 
 ## Section 4 - Pipleline
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/7b042e17-bbf8-4b07-877c-43138dff1fc1" alt="Image" width="1050" />
+  <img src="https://github.com/user-attachments/assets/b6534519-c735-4140-83bc-cb8d67e4af94" alt="Image" width="1050" />
 </div>
 
 The image shows a pipeline that uses a combination of object detection, regression, and large language models (LLMs) to process and interpret sidewalk damage.
@@ -46,8 +46,9 @@ This pipeline could be used in real-time applications to identify and assess haz
 
 ## Section 5 - Architecture
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/864298d6-b411-47e7-b17d-62bc3adc4e81" alt="Image" width="550" />
+  <img src="https://github.com/user-attachments/assets/12f6239a-99d2-461a-b397-3efb38424fa8" alt="Image" width="550" />
 </div>
+
 This architecture showcases a Vision Transformer (ViT) for classifying sidewalk damage severity:
 
 1.	Input Image: The image is split into small patches.
