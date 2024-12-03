@@ -9,7 +9,7 @@ Visually impaired individuals often encounter significant challenges in navigati
 - [Model](#Model)
 - [Results](#results)
 - [Testing](#testing)
-
+- [Resources](#Resources) 
 ---
 
 ## Data
