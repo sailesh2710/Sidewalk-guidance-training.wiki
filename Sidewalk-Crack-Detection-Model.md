@@ -1,7 +1,7 @@
 ## Overview
 This Colab notebook demonstrates the training and deployment of a YOLOv11 model for detecting sidewalk damages, leveraging the PyTorch framework for efficient deep learning operations. The dataset, annotated using RoboFlow and exported in YOLOv11-compatible format, provides bounding box annotations for sidewalk damages. YOLOv11, built upon the ultralytics framework, utilizes weights pretrained on the ImageNet dataset, enabling the model to extract rich features through transfer learning. This approach significantly enhances performance even with a limited dataset, ensuring faster convergence and higher accuracy. Training involves minimizing losses such as box, class, and distribution focal loss (DFL), while key metrics like precision, recall, mAP@0.5, and mAP@0.5:0.95 are tracked for evaluation. Visualizations of training and validation trends, including losses and metrics, allow detailed performance analysis. Finally, the trained model is exported as a TensorFlow Lite (TFLite) format, making it deployable on edge devices for real-world applications.
 
-**Colab Link:** 
+Colab Link:  https://colab.research.google.com/drive/1Cb9Llzt7bQq8VVHtqeY7d_qerLkBOh6z?usp=sharing
 
 
 ## Table of Contents
@@ -137,7 +137,7 @@ Below are the results of the model predictions on  test images:
 
 ## Resources
 - Data Access: https://app.roboflow.com/objectdetection-xkyum/sidewalk-guidance/3
-- Training Code Colab: 
+- Training Code Colab: https://colab.research.google.com/drive/1Cb9Llzt7bQq8VVHtqeY7d_qerLkBOh6z?usp=sharing
 
 
 
